@@ -1,0 +1,59 @@
+
+{
+  "valor": "Inicio",
+  "hijos": [
+
+    {
+      "valor": "Python",
+
+      "hijos": [
+
+        {
+          "valor": "Desarrollo Web",
+
+          "hijos": [
+
+            {
+              "valor": "Backend"
+            },
+
+            {
+              "valor": "Frameworks"
+            },
+
+            {
+              "valor": "Frontend"
+            }
+
+          ]
+        },
+
+        {
+          "valor": "Estructuras de Datos",
+
+          "hijos": [
+
+            {
+              "valor": "Listas"
+            },
+
+            {
+              "valor": "Pilas"
+            },
+
+            {
+              "valor": "Colas"
+            },
+
+            {
+              "valor": "Árboles"
+            }
+
+          ]
+        }
+
+      ]
+    }
+
+  ]
+}
